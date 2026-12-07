@@ -36,7 +36,6 @@
             {
                 Console.WriteLine("ERROR");
             }
-
         }
 
         static void ForLoop()
