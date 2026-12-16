@@ -12,8 +12,10 @@ namespace FindWord
             Console.WriteLine("Kasuta formaati: s--a, " +
                 "Kus - tähistab tundmatut tähte");
 
-            string choice = Console.ReadLine();
-            WordFinder(choice);
+            string input = Console.ReadLine();
+            //Kui välja kutsutavas meetodis on parameeter, siis
+            //tuleb välja kutsumise kohas lisada ka parameeter sulgudesse
+            WordFinder(input);
         }
 
         private static void WordFinder(string choice)
